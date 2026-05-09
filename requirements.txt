@@ -1,0 +1,7 @@
+requests
+pandas
+pyspark
+matplotlib
+seaborn
+pyarrow
+fastparquet
